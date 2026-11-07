@@ -4,7 +4,7 @@ source /usr/share/cachyos-fish-config/conf.d/done.fish
 ## Set values
 ## Run fastfetch as welcome message
 function fish_greeting
-    fastfetch
+    command timeout --kill-after=1s 5s fastfetch
 end
 
 # Format man pages
